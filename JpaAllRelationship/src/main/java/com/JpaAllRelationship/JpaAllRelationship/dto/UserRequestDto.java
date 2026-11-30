@@ -10,7 +10,7 @@ public record UserRequestDto(
         @Size(min = 5, max = 30, message = "Name must be with in the 5 and 30 characters")
         String name,
 
-        @NotNull(message = "Profile Id is required")
+        @NotNull(message = "Profile Cant be null")
         Long profileId
 ) {
 }
